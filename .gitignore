@@ -1,0 +1,15 @@
+# Sensitive config (contains API keys / secrets)
+config.json
+
+# Runtime logs
+nohup.out
+
+# Compressed archive (binary artifact, not needed in source)
+picoclaw_Linux_armv6.tar.gz
+
+# Workspace runtime data (sessions, state, memory — device-specific)
+workspace/sessions/
+workspace/state/
+
+# Binary (large, platform-specific)
+# picoclaw  ← intentionally keeping this out too (optional, uncomment to exclude)
